@@ -1,0 +1,104 @@
+{
+  "fps": 30,
+  "total_frames": 1050,
+  "duration_s": 35,
+  "shots": [
+    {
+      "id": 1,
+      "a": 0,
+      "b": 167,
+      "light": "dusk_purple_gold",
+      "set": "parade_dusk",
+      "xfade": 0
+    },
+    {
+      "id": 2,
+      "a": 167,
+      "b": 348,
+      "light": "daylight_vivid",
+      "set": "pit_day",
+      "xfade": 0
+    },
+    {
+      "id": 3,
+      "a": 348,
+      "b": 495,
+      "light": "night_warm_spill",
+      "set": "workshop_night",
+      "xfade": 0
+    },
+    {
+      "id": 4,
+      "a": 495,
+      "b": 637,
+      "light": "night_warm_spill",
+      "set": "tomb_night",
+      "xfade": 4
+    },
+    {
+      "id": 5,
+      "a": 637,
+      "b": 705,
+      "light": "rain_overcast",
+      "set": "mound_rain",
+      "xfade": 0
+    },
+    {
+      "id": 6,
+      "a": 705,
+      "b": 851,
+      "light": "daylight_vivid",
+      "set": "well_day",
+      "xfade": 0
+    },
+    {
+      "id": 7,
+      "a": 851,
+      "b": 1050,
+      "light": "dusk_purple_gold",
+      "set": "museum_dusk",
+      "xfade": 6
+    }
+  ],
+  "flashes": [
+    {
+      "f": 635,
+      "dur": 4
+    },
+    {
+      "f": 703,
+      "dur": 4
+    }
+  ],
+  "kicks": [
+    [
+      537,
+      0.14
+    ],
+    [
+      637,
+      0.22
+    ],
+    [
+      800,
+      0.26
+    ]
+  ],
+  "events": {
+    "F_HOOK": 10,
+    "F_SOLDIERS": 112,
+    "F_PIT_REVEAL": 167,
+    "F_WORKERS": 221,
+    "F_FACES": 394,
+    "F_WEAPONS": 432,
+    "F_ARMOR": 472,
+    "F_CROSSBOW": 537,
+    "F_MERCURY": 582,
+    "F_STORM": 637,
+    "F_WELL_1974": 710,
+    "F_STRIKE": 800,
+    "F_MUSEUM": 855,
+    "F_SEALED": 948,
+    "F_END": 1034
+  }
+}
